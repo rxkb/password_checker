@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Document</title>
+</head>
+
+<body class="container">
+
+    <form method="post" class=" mt-5 was-validated">
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Login</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" name="exampleInputEmail1" required>
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label" >Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword1" name="exampleInputPassword1" required>
+    </div>
+    <button type="button" class="btn btn-primary" onclick="checkPassword()">Submit</button>
+    </form>
+
+    <div id="alerts" style="display: none;">
+        <!--Length-->
+        <div id="length" class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+            <p id="length-msg"></p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        <!--Upper case-->
+        <div id="upper" class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+            <p id="upper-msg"></p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        <!--Special char-->
+        <div id="special-char" class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+            <p id="special-char-msg"> </p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        <!--One number-->
+        <div id="number" class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+            <p id="msg"></p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+      <!--Score-->
+         <div id="score" class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
+            <p id="score-msg"></p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+              
+    </div>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+ 
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
