@@ -1,0 +1,55 @@
+/*GLOBAL*/
+
+body{
+    background-color: #E9E9E9;
+    color: #3148F6;
+    text-align: center;
+}
+
+/*HEADER*/
+
+#header h1 {
+    font-size: 64px;
+    margin-bottom: 0;
+}
+
+#header p{
+   font-size: 24px;
+   margin-top: 5px; 
+}
+
+#header ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+
+#header ul li{
+    display: inline-block;
+    margin: 0 20px;
+}
+
+#header ul li a {
+    text-decoration: none;
+}
+
+#about {
+    background-color: #3148F6;
+    color: #E9E9E9;
+    text-align: left;
+}
+
+#experience {
+    text-align: left;
+    padding-left: 0;
+}
+
+.single-experience{
+    list-style: none;
+}
+
+#experience .single-experience div{
+    text-align: right;
+}
+
+

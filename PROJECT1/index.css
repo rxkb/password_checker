@@ -1,0 +1,184 @@
+/*NAVIGATION*/
+body{
+    margin-top: 20px;
+    background-color: #1f2039;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1em;
+    color: #E9E9E9;
+    line-height: 2;
+    
+}
+
+h1 {
+  font-size: 2em;
+  color: #a5b4fc;
+  font-family: 'Montserrat', sans-serif;
+}
+#navigation{
+    
+    background-color:#E9E9E9; 
+
+}
+
+
+#navigation ul{
+    
+    list-style: none;
+    text-align: center;
+    margin-top: 0px;
+    padding-left: 0px;
+    margin-bottom: 0px;
+}
+
+#navigation a{
+
+    text-decoration: none;
+    color: black;
+
+}
+
+#navigation ul li{
+    display: inline-block;
+    padding: 10px;
+  
+}
+
+/*ABOUTME*/
+
+#aboutme{
+    background-color: #E9E9E9;
+
+}
+
+
+
+#aboutme img{
+    height: 60px;
+    width: 60px;
+}
+
+#aboutme #logo{
+    
+    text-align: center;
+    
+    
+}
+
+#aboutme #contact{
+    
+    text-align: center;
+    
+
+}
+
+/*EXPERIENCE*/
+
+#experience{
+    border: 1px solid #E9E9E9;
+    border-radius: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+#experience h1{
+
+    margin-top: 10px;
+}
+
+#experience ol{
+    list-style: none;
+}
+
+
+.date{
+
+    text-align: right;
+}
+
+
+/*EDUCATION*/
+
+#education{
+        border: 1px solid #E9E9E9;
+        border-radius: 10px;
+        padding-left: 10px;
+        
+}
+
+#education h1{
+
+    margin-top: 10px;
+
+}
+
+/*PROJECTS*/
+
+#projects{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.project img {
+
+    height: 300px;
+    width: 300px;
+}
+
+/*SKILLS*/
+#skills{
+    background-color:  #E9E9E9;
+    color:black;
+    padding: 10px;
+}
+
+#skills h1{
+    color: black;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

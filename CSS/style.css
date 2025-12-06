@@ -1,0 +1,17 @@
+  h1{
+            color: blue;
+            background-color: azure;
+            font-size: 80px;
+            border-width:10px;
+            border-style: ;
+
+        }
+
+        img {
+            border-radius: 50%;
+            border: 2px solid red;
+            
+            margin-left: 600px;
+            
+            width: 600px;
+        }
